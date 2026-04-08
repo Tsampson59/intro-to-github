@@ -1,0 +1,131 @@
+INTRODUCTION TO CSS
+CSS ( Cascading style sheets ) is used to style and format HTML Documents.
+It controls layout,colors,fonts,spacing, and overall presentation.
+CSS separates content (HTML) from design, making web pages easier to maintain.
+
+//TYPES OF CSS
+1. Internal CSS
+2. Inline CSS
+3. External CSS
+
+1.Internal CSS
+This type of CSS is used inside the <head> of our HTML Documents
+It uses the <style></style>
+
+2.Inline CSS
+This type of css uses the style attribute inside of a tag.
+
+3. External CSS
+This type of css is done in a separate css file and uses the <link> tag to connect to a HTML Document
+
+
+SELECTORS AND DECLARATORS
+SELECTORS - targets the html element(s) you want to style
+WAYS TO SELECT HTML ELEMENTS
+1. By tags
+tagName {
+    cssProperty : value;
+}
+2. ID SELECTOR #
+#name {
+    cssProperty : value;
+}
+3. CLass selector .
+.tool{
+    text-transform: uppercase
+}
+4. Universal Selector *
+*{
+    font-size : 40px;
+}
+
+rules of css
+inheritance : some properties are inherited by child elements.
+Last rule wins : if multiple rules apply, the last one in style sheet takes precedence.
+specificity: inline styles > ids > class > tagName
+
+CSS PROPERTIES AND VALUES
+properties : the aspect of the element you want to change (e.g color, font-size,font-family, hegiht, width)
+Value - the setting applied to the property.
+
+COMMON CSS PROPERTIES AND VALUES
+TEXT styling
+-FONT-SZE : CONTROLS THE SIZE OF TEXT.
+p { font-size : 50px}
+-LINE-HEIGHT : sets the spacing between lines of text
+-Text-align : aligns text ( left,right,center, justify)
+-Text-Decoration : adds effects like underline, overline, line-through.
+-Font-weight : defines the thickness of text (nromal, bold, lighter, and numeric values)
+-Font-family
+-Wordspacing
+textspacing
+
+Colors and background color
+text color
+p{
+    color : blue;
+}
+background color
+GRADIENT
+example
+.div{
+    background : linear-gradient(direct, color, color)
+}
+
+UNITS OF MEASUREMENT
+absolute UNITS : px,cm,mm,in
+relative units : %,em,rem,vh,vw
+
+
+COMBINING SELECTORS
+apply styels to multiple elements
+
+Descendant Selector
+Targets elements inside another
+div
+p
+p
+div/
+
+THE CSS BOX MODEL
+-Every element is a box with:
+Content - text/image
+Padding - space inside border
+border - outline around an element
+border-radius- manipulates the edges of the box
+margin -  space outside the border
+
+div {
+    margin: 20px;
+    Padding: 10px;
+    border: 2px solid black;
+}
+
+CSS FLEXBOX
+-Flexible layout system for aligning items.
+.container {
+    display : flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+POSITION PROPERTIES
+static (default)
+relative
+absolute
+fixed
+sticky
+
+Background Images
+example
+div {
+    background-image: url("");
+    other properties are
+    background-repeat
+    background-size
+    background-position
+}
+
+css variables
+... used to define reuseable value
+CSS CALL()

@@ -1,0 +1,27 @@
+.box {
+    border: 2px solid red;
+    border-radius:5px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10%;
+    margin: 10%;
+
+
+}
+
+
+
+
+.boxs{
+    border: 1px solid blue;
+    width: 25%;
+    height: 25%;
+    border-radius: 1px;
+    display: flex;
+    padding: 10%;
+    margin: 5%;
+    align-items: center;
+    justify-content: center;
+    
+}
